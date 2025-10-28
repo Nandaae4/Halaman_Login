@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Mahasiswa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h1>Login Mahasiswa</h1>
+      <p>Selamat datang! Silakan masukkan NIM dan Password.</p>
+
+      <form id="login-form">
+        <div class="input-group">
+          <label for="nim">NIM (Nomor Induk Mahasiswa)</label>
+          <input
+            type="text"
+            id="nim"
+            name="nim"
+            placeholder="Contoh: A11.2023.12345"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Masukkan password Anda"
+            required
+          />
+        </div>
+
+        <button type="submit" class="login-button">Login</button>
+
+        <div class="options">
+          <a href="#" class="forgot-password">Lupa Password?</a>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
